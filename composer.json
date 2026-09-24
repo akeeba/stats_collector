@@ -30,7 +30,9 @@
 		"exclude": [
 			".idea/**",
 			".gitignore",
-			"composer.lock"
+			"composer.lock",
+			"AGENTS.md",
+			".claude/**"
 		]
 	}
 }
